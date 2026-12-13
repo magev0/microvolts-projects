@@ -35,4 +35,4 @@ If you want a proper interface, write a separate frontend using a real framework
 
 The project heavily relies on the [ToyBattlesHQ](https://github.com/SoWeBegin/MicrovoltsEmulator) emulator's API, credits to the author. Note that the repo has since been taken down due to a DMCA.
 ### Installation & Configuration
-check out [Installation & Configuration](Setup%20and%20configuration.md)
+check out [Installation & Configuration](https://github.com/magev0/microvolts-projects/blob/master/MV_overvolts_achievement_system/docs/Setup%20and%20configuration.md)
