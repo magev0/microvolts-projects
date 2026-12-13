@@ -17,8 +17,15 @@ https://www.youtube.com/watch?v=ZG2P97g2UyI
 https://www.youtube.com/watch?v=DG5uh2NjYb8
 
 ## Project Status
-I'm no longer actively working on this project as I haven't had the time or motivation to keep this repo maintained. If you'd like to continue the work or take it in your own direction, feel free to fork it. check the [TODO](TODO.md) list for what's left.
-
+I'm no longer actively working on this project as I haven't had the time or motivation to keep this repo maintained. If you'd like to continue the work or take it in your own direction, feel free to fork it. check the TODO list for what's left.
+## TODOS
+- [ ] Port to Typescript for null safety
+- [ ] Write unit tests 
+- [ ] Refactor Services and controllers
+- [ ] Secure code review
+- [ ] Automate the setup process and containerize the project
+- [ ] Write UI/Fronted  (currently stuck with server-side rendering using  EJS)
+- [ ]  Add item generation script for the lootbox system
 
 ## Features
 - Referral Wheel
