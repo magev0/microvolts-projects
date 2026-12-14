@@ -26,6 +26,8 @@ I'm no longer actively working on this project as I haven't had the time or moti
 - [ ] Automate the setup process and containerize the project
 - [ ] Write UI/Fronted  (currently stuck with server-side rendering using  EJS)
 - [ ]  Add item generation script for the lootbox system
+- [ ]  docker compose
+- [ ]  full security audit
 
 ## Features
 - Referral Wheel
