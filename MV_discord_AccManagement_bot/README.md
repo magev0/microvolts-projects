@@ -3,7 +3,8 @@
 A Discord slash-command bot for managing player accounts on a MicroVolts private server. Credentials are stored in a MariaDB database with bcrypt-hashed passwords.
 
 ---
-
+## TODO
+- [ ] docker image
 ## Commands
 
 | Command | Description |
